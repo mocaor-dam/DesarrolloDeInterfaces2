@@ -45,7 +45,7 @@ Titans As The Fate Of The World Hangs In The Balance.
                       Positioned(left: 150, top: 590,child: Image.asset("assets/images/IMAX.png", height: 100, width: 200, )),
                       Positioned(left: 310, top: 590,child: Image.asset("assets/images/legendary.png", height: 100, width: 200, )),
 
-                      Positioned(right: 0, bottom: 0,child: Expanded(child: Container(width: 200, height: 100, color: Colors.blue, child: Center(child: Text("BUY TICKETS", style: TextStyle(color: Colors.white, fontSize: 15, fontWeight: .bold,),)),)))
+                      Positioned(right: 0, bottom: 0,child: Expanded(child: Container(width: 200, height: 100, color: Colors.blue, alignment: .center, child: Text("BUY TICKETS", style: TextStyle(color: Colors.white, fontSize: 15, fontWeight: .bold,),),)))
                     ],
                   ),
                 ),
